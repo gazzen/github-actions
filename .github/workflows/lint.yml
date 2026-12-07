@@ -1,4 +1,4 @@
-# lint: check if anyone has edit/change the code, and check the code format or not
+# lint: check if anyone has edit/change the code, and check the code format or not.
 
 name: Auto Linter
 
