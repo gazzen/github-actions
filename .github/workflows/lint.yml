@@ -1,0 +1,19 @@
+# lint: check if anyone has edit/change the code, and check the code format or not
+
+name: Auto Linter
+
+on: 
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    # this will automatically the clone the code
+    steps:
+      - name: Checkout/Clone the Code
+        uses: actions/checkout@v7
+
+        # this step install the Linting Tool
+      - name: Install Linter
+        run: pip install ruff
